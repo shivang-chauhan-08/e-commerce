@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartShop-Cart</title>
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar bg-dark">
+        <h1 class="text-white">SmartShop - Online Electronics Store - Cart</h1>
+        <div>
+            <button class="btn btn-info"><a href="dashboard.html" class="btn">Dashboard</a></button>
+            <button class="btn btn-danger"><a href="index.html" class="btn">LogOut</a></button>
+        </div>
+    </nav>
+
+    <div class="cart">
+        <table class="table">
+            <thead>
+                <th>Id</th>
+                <th>Name</th>
+                <th>Description</th>
+                <th>Price</th>
+                <th>Remove</th>
+            </thead>
+            <tbody id="cart-product">
+                
+            </tbody>
+        </table>
+    </div>
+
+
+    <script type="module" src="dist/script.js" defer></script>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

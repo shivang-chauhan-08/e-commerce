@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartShop</title>
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- NavBar -->
+    <nav class="navbar bg-dark">
+        <h1 class="text-white">SmartShop - Online Electronics Store</h1>
+        <div>
+            <button class="btn btn-info" data-bs-toggle="modal" data-bs-target="#login-modal">Login</button>
+            <button class="btn btn-info" data-bs-toggle="modal" data-bs-target="#register-modal">Register</button>
+            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#admin-modal">Admin</button>
+            <!-- <a href="dashboard.html">dashboard</a> -->
+        </div>
+    </nav>
+
+    <!-- Modal for Register -->
+    <div class="modal fade bg-secondary" id="register-modal" tab-index="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3 class="modal-title">Register</h3>
+                    <button class="btn btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form class="form" method="post">
+                        <div class="row m-2">
+                            <label for="name"></label>
+                            <input type="text" placeholder="Enter your Name" id="name" required>
+                        </div>
+                        <div class="row m-2">
+                            <label for="email"></label>
+                            <input type="email" placeholder="Enter your Email" id="email" required>
+                        </div>
+                        <div class="row m-2">
+                            <label for="mobile"></label>
+                            <input type="number" placeholder="Enter your Mobile" id="mobile" required>
+                        </div>
+                        <div class="row m-2">
+                            <label for="password"></label>
+                            <input type="password" placeholder="Enter your Password" id="password" required>
+                        </div>
+                        <div class="row m-2">
+                            <button class="btn btn-success col m-2" type="submit" id="register">Register</button>
+                            <button class="btn btn-danger col m-2" data-bs-dismiss="modal">Cancel</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal for Login -->
+    <div class="modal fade bg-secondary" id="login-modal" tab-index="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3 class="modal-title">Login</h3>
+                    <button class="btn btn-close" data-bs-target="#login-modal" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form class="form">
+                        <div class="row m-2">
+                            <label for="email"></label>
+                            <input type="email" placeholder="Enter your Email" id="lo-email" required>
+                        </div>
+                        <div class="row m-2">
+                            <label for="password"></label>
+                            <input type="password" placeholder="Enter your Password" id="lo-password" required>
+                        </div>
+                        <div class="row m-2">
+                            <button class="btn btn-success col m-2" type="button" id="login">Login</button>
+                            <button class="btn btn-danger col m-2" data-bs-dismiss="modal">Cancel</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal for Admin Login -->
+    <div class="modal fade bg-secondary" id="admin-modal" tab-index="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3 class="modal-title">Admin Login</h3>
+                    <button class="btn btn-close" data-bs-target="#admin-modal" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form class="form">
+                        <div class="row m-2">
+                            <label for="email"></label>
+                            <input type="email" placeholder="Enter Admin Email" id="ad-email" required>
+                        </div>
+                        <div class="row m-2">
+                            <label for="password"></label>
+                            <input type="password" placeholder="Enter Admin Password" id="ad-password" required>
+                        </div>
+                        <div class="row m-2">
+                            <button class="btn btn-success col m-2" type="button" id="admin">Admin Login</button>
+                            <button class="btn btn-danger col m-2" data-bs-dismiss="modal">Cancel</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="dist/script.js" defer></script>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

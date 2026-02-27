@@ -1,0 +1,13 @@
+Practical Scenario: SmartShop E-Commerce System (Use git,css,html,javascript,typescript,bootstrap, Json file) and explain me 
+where you use all concepts and why?
+You are building a small e-commerce system called:
+
+SmartShop – Online Electronics Store
+
+It has:
+👤 User Login/Register
+🔐 Session management
+📦 Product List (loaded from JSON file)
+🛒 Add to Cart
+🧾 Cart Page
+👨‍💼 Admin Dashboard (manage products)

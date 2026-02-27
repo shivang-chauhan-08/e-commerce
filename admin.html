@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartShop-Admin</title>
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar bg-dark">
+        <h1 class="text-white">SmartShop - Online Electronics Store - Admin Dashboard</h1>
+        <div>
+            <button class="btn btn-danger" id="logout"><a href="index.html" class="btn">LogOut</a></button>
+        </div>
+    </nav>
+
+    <div class="m-2">
+        <button class="btn btn-info" data-bs-toggle="modal" data-bs-target="#create-product">Create Product</button>
+    </div>
+
+    <!-- Modal for Create product -->
+    <div class="modal fade bg-secondary" id="create-product" tab-index="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3 class="modal-title">Create Product</h3>
+                    <button class="btn btn-close" data-bs-target="#create-product" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form class="form">
+                        <div class="row m-2">
+                            <label for="id"></label>
+                            <input type="text" placeholder="Enter Product Id" id="id" required>
+                        </div>
+                        <div class="row m-2">
+                            <label for="p-name"></label>
+                            <input type="text" placeholder="Enter Product Name" id="p-name" required>
+                        </div>
+                        <div class="row m-2">
+                            <label for="description"></label>
+                            <input type="text" placeholder="Enter Product Description" id="description" required>
+                        </div>
+                        <div class="row m-2">
+                            <label for="price"></label>
+                            <input type="number" placeholder="Enter Product Price" id="price" required>
+                        </div>
+                        <div class="row m-2">
+                            <button class="btn btn-success col m-2" type="button" id="create">Create</button>
+                            <button class="btn btn-danger col m-2" data-bs-dismiss="modal">Cancel</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="products">
+        <table class="table">
+            <thead>
+                <th>Id</th>
+                <th>Name</th>
+                <th>Description</th>
+                <th>Price</th>
+                <th>Delete</th>
+            </thead>
+            <tbody id="admin-product">
+                
+            </tbody>
+        </table>
+    </div>
+
+
+    <script type="module" src="dist/script.js" defer></script>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
